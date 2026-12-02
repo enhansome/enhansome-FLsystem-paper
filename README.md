@@ -39,19 +39,19 @@ Papers with 🎓 have been peer-reviewed and presented in academic conferences.
 
 > Federated Analytics
 
-* **Alibaba-3**:  Walle: An End-to-End, General-Purpose, and Large-Scale Production System for Device-Cloud Collaborative Machine Learning | [`PDF`](https://www.usenix.org/system/files/osdi22-lv.pdf), [`Github`](https://github.com/alibaba/MNN) ⭐ 16,666 | 🐛 125 | 🌐 C++ | 📅 2026-11-30 🎓
+* **Alibaba-3**:  Walle: An End-to-End, General-Purpose, and Large-Scale Production System for Device-Cloud Collaborative Machine Learning | [`PDF`](https://www.usenix.org/system/files/osdi22-lv.pdf), [`Github`](https://github.com/alibaba/MNN) ⭐ 16,679 | 🐛 127 | 🌐 C++ | 📅 2026-12-01 🎓
 * **LinkedIn**: LinkedIn's Audience Engagements API: A Privacy Preserving Data Analytics System at Scale |
   [`PDF`](https://arxiv.org/abs/2002.05839)
 
 > Cross-silo
 
-* **WeBank**:  Federated Learning White Paper V1.0 | [`PDF`](​​https://aisp-1251170195.cos.ap-hongkong.myqcloud.com/fedweb/1552917186945.pdf),  [`FATE`](https://github.com/FederatedAI/FATE) ⭐ 6,110 | 🐛 20 | 🌐 Python | 📅 2026-11-26, [`KubeFATE`](https://github.com/FederatedAI/KubeFATE) ⭐ 436 | 🐛 85 | 🌐 Go | 📅 2024-10-31, [FATE-FLOW](https://federatedai.github.io/FATE-Flow/latest/fate_flow/), [FATE-LLM](https://arxiv.org/pdf/2310.10049.pdf)
-* **Nvidia**:  Federated Learning for Healthcare Using NVIDIA *Clara* | [`PDF`](https://developer.download.nvidia.com/CLARA/Federated-Learning-Training-for-Healthcare-Using-NVIDIA-Clara.pdf), [`Github`](https://github.com/NVIDIA/NVFlare) ⭐ 1,019 | 🐛 128 | 🌐 Python | 📅 2026-11-30
+* **WeBank**:  Federated Learning White Paper V1.0 | [`PDF`](​​https://aisp-1251170195.cos.ap-hongkong.myqcloud.com/fedweb/1552917186945.pdf),  [`FATE`](https://github.com/FederatedAI/FATE) ⭐ 6,111 | 🐛 20 | 🌐 Python | 📅 2026-11-26, [`KubeFATE`](https://github.com/FederatedAI/KubeFATE) ⭐ 436 | 🐛 85 | 🌐 Go | 📅 2024-10-31, [FATE-FLOW](https://federatedai.github.io/FATE-Flow/latest/fate_flow/), [FATE-LLM](https://arxiv.org/pdf/2310.10049.pdf)
+* **Nvidia**:  Federated Learning for Healthcare Using NVIDIA *Clara* | [`PDF`](https://developer.download.nvidia.com/CLARA/Federated-Learning-Training-for-Healthcare-Using-NVIDIA-Clara.pdf), [`Github`](https://github.com/NVIDIA/NVFlare) ⭐ 1,020 | 🐛 138 | 🌐 Python | 📅 2026-12-02
 * **IBM**: IBM Federated Learning: An Enterprise Framework White Paper | [`PDF`](https://arxiv.org/pdf/2007.10987.pdf), [`Github`](https://ibmfl.mybluemix.net/github)
 
 ### Framework
 
-* OpenMined: PySyft | [`Github`](https://github.com/OpenMined/PySyft) ⭐ 10,065 | 🐛 7 | 🌐 Python | 📅 2026-11-30
+* OpenMined: PySyft | [`Github`](https://github.com/OpenMined/PySyft) ⭐ 10,066 | 🐛 8 | 🌐 Python | 📅 2026-12-01
 * Ant: SecretFlow | [`Github`](https://github.com/secretflow/secretflow) ⭐ 2,720 | 🐛 92 | 🌐 Python | 📅 2026-04-24
 * ByteDance: Fedlearner | [`Github`](https://github.com/bytedance/fedlearner) ⭐ 897 | 🐛 78 | 🌐 Python | 📅 2026-07-06
 * Baidu: Paddle | [`Github`](https://github.com/PaddlePaddle/PaddleFL) ⭐ 511 | 🐛 56 | 🌐 Python | 📅 2023-07-26
@@ -70,7 +70,7 @@ Papers with 🎓 have been peer-reviewed and presented in academic conferences.
 * [FedLab](https://github.com/SMILELab-FL/FedLab) ⭐ 824 | 🐛 9 | 🌐 Jupyter Notebook | 📅 2025-10-20: A flexible Federated Learning Framework based on PyTorch, simplifying your Federated Learning research.
 * [Rosetta](https://github.com/LatticeX-Foundation/Rosetta) ⭐ 550 | 🐛 6 | 🌐 C++ | 📅 2022-04-26: A Privacy-Preserving Framework Based on TensorFlow
 * [**FedScale**](https://github.com/SymbioticLab/FedScale) ⭐ 421 | 🐛 46 | 🌐 Python | 📅 2023-12-18: Benchmarking Model and System Performance of Federated Learning | [ICML 22](https://arxiv.org/abs/2105.11367) 🎓
-* [FEDn](https://github.com/scaleoutsystems/fedn) ⭐ 170 | 🐛 0 | 🌐 Python | 📅 2026-11-13: A scalable, resilient and model agnostic hierarchical federated learning framework. - [Paper](https://arxiv.org/abs/2103.00148)
+* [FEDn](https://github.com/scaleoutsystems/fedn) ⭐ 170 | 🐛 0 | 🌐 Python | 📅 2026-12-01: A scalable, resilient and model agnostic hierarchical federated learning framework. - [Paper](https://arxiv.org/abs/2103.00148)
 * [FedEval](https://github.com/Di-Chai/FedEval) ⭐ 47 | 🐛 11 | 🌐 C++ | 📅 2024-04-26: A Benchmark System with a Comprehensive Evaluation Model for Federated Learning
 * [EasyFL](https://github.com/EasyFL-AI/EasyFL) ⭐ 26 | 🐛 0 | 📅 2023-08-23: A Low-code Federated Learning Platform For Dummies
 * [Flower](https://flower.dev/): A Friendly Federated Learning Research Framework
@@ -90,8 +90,8 @@ Papers with 🎓 have been peer-reviewed and presented in academic conferences.
 
 ## Edge / Mobile
 
-* Alibaba: MNN | [`Github`](https://github.com/alibaba/MNN) ⭐ 16,666 | 🐛 125 | 🌐 C++ | 📅 2026-11-30
-* Google: TFlite | [`Github`](https://www.tensorflow.org/lite/examples/on_device_training/overview), [`Github`](https://github.com/google/federated-compute) ⭐ 107 | 🐛 14 | 🌐 C++ | 📅 2026-11-27
+* Alibaba: MNN | [`Github`](https://github.com/alibaba/MNN) ⭐ 16,679 | 🐛 127 | 🌐 C++ | 📅 2026-12-01
+* Google: TFlite | [`Github`](https://www.tensorflow.org/lite/examples/on_device_training/overview), [`Github`](https://github.com/google/federated-compute) ⭐ 107 | 🐛 14 | 🌐 C++ | 📅 2026-12-01
 * MIT: Tiny Training Engine | [`Github`](https://tinytraining.mit.edu/)
 * [Private Compute Core Architecture](https://arxiv.org/pdf/2209.10317.pdf)
 * Enabling conversational interaction on mobile with LLMs | Google [`Blog`](https://ai.googleblog.com/2023/05/enabling-conversational-interaction-on.html?m=1)
@@ -177,11 +177,11 @@ Papers with 🎓 have been peer-reviewed and presented in academic conferences.
 
 ## Other FL paper list
 
-* <https://github.com/innovation-cat/Awesome-Federated-Machine-Learning> ⭐ 2,102 | 🐛 9 | 📅 2024-05-30
-* <https://github.com/youngfish42/Awesome-Federated-Learning-on-Graph-and-Tabular-Data#federated-learning-framework> ⭐ 2,021 | 🐛 0 | 🌐 Python | 📅 2026-11-11
+* <https://github.com/innovation-cat/Awesome-Federated-Machine-Learning> ⭐ 2,103 | 🐛 9 | 📅 2024-05-30
+* <https://github.com/youngfish42/Awesome-Federated-Learning-on-Graph-and-Tabular-Data#federated-learning-framework> ⭐ 2,022 | 🐛 0 | 🌐 Python | 📅 2026-11-11
 * <https://github.com/chaoyanghe/Awesome-Federated-Learning> ⭐ 2,020 | 🐛 5 | 📅 2022-09-03
 * <https://github.com/weimingwill/awesome-federated-learning#resource-allocation> ⭐ 737 | 🐛 1 | 🌐 Shell | 📅 2025-11-16
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
